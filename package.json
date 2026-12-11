@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/ccnmtl/case-consortium#readme",
   "devDependencies": {
-    "eslint": "~8.35.0"
+    "eslint": "~10.16.0"
   }
 }
